@@ -8,7 +8,9 @@ A web application for managing university course enrollment, built with Django. 
 
 ## Video walkthrough
 
-[Watch the 30-second University Register demo (MP4)](docs/university-register-demo.mp4)
+https://github.com/user-attachments/assets/1aec9b70-9939-46ae-99e1-00b1c97b3119
+
+[Download the MP4](docs/university-register-demo.mp4)
 
 The video is in Spanish and covers the dashboard, student and professor directories, registration, course search, enrollment, and class rosters for professors.
 
